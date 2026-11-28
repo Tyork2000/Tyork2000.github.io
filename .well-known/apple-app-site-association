@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TEAMID.de.tyork.teller"],
+        "components": [{ "/": "/r/*", "comment": "Geteilte Viteska-Rezepte" }]
+      }
+    ]
+  }
+}
