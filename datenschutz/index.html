@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Datenschutz · Viteska</title>
+<style>
+  :root { --bg: #FBF7EE; --card: #FFFFFF; --text: #1E2A23; --muted: #5B6B60; --line: #E7E1D4; --accent: #2E6B4A; --green: #1F3D2C; --warn: #FFF3CD; --warntext: #5C4400; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14231B; --card: #1C2E24; --text: #EEF3EE; --muted: #A9B8AD; --line: #2A3F33; --accent: #6FCF97; --warn: #3A3214; --warntext: #F3E2A6; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+  main { max-width: 720px; margin: 0 auto; padding: 28px 20px 60px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 18px; color: var(--text); text-decoration: none; }
+  .logo { width: 34px; height: 34px; border-radius: 9px; background: var(--green); color: #EAF2EC; display: grid; place-items: center; font-weight: 700; }
+  .lang { color: var(--accent); font-size: 15px; text-decoration: none; }
+  h1 { font-size: 30px; line-height: 1.15; margin: 22px 0 6px; }
+  h2 { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 30px 0 8px; }
+  .card { background: var(--card); border-radius: 14px; padding: 16px 18px; }
+  .card + .card { margin-top: 10px; }
+  .card h3 { font-size: 17px; margin: 0 0 6px; }
+  .card p, .card ul { margin: 0; }
+  .card p + p { margin-top: 8px; }
+  ul { padding-left: 20px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+  .draft { background: var(--warn); color: var(--warntext); border-radius: 14px; padding: 14px 16px; font-size: 14px; margin: 16px 0; }
+  .ph { background: var(--warn); color: var(--warntext); padding: 0 4px; border-radius: 4px; font-weight: 600; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 16px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <a class="brand" href="/support/"><span class="logo">V</span>Viteska</a>
+  <a class="lang" href="/privacy/" hreflang="en">English</a>
+</header>
+
+<h1>Datenschutzerklärung</h1>
+<p class="muted">für die iPhone-App Viteska · Stand: Dezember 2026</p>
+<div class="draft"><strong>ENTWURF – vor der Veröffentlichung entfernen.</strong> Diesen Text hat eine KI anhand des App-Codes erstellt. Bitte selbst prüfen (lassen). Das ist keine Rechtsberatung. Gelb markierte Platzhalter (Name, Anschrift) ausfüllen.</div>
+
+<h2>Kurz gesagt</h2>
+<div class="card">
+  <ul>
+    <li>Deine Einträge, dein Vorrat, deine Rezepte, Fotos und Einstellungen bleiben <strong>nur auf deinem iPhone</strong>. Wir bekommen sie nie.</li>
+    <li>Es gibt <strong>kein Konto</strong>, keine Analyse-, Werbe- oder Tracking-Werkzeuge.</li>
+    <li>Die App baut nur wenige Verbindungen auf: zu <strong>Expo</strong> (Updates), zu <strong>Open Food Facts</strong> (nur beim Barcode-Scan) und zu <strong>GitHub Pages</strong> (nur, wenn ein Teilen-Link geöffnet wird). Diese Verbindungen sind unten genau beschrieben.</li>
+  </ul>
+</div>
+
+<h2>Verantwortlich</h2>
+<div class="card">
+  <p><span class="ph">[NAME]</span><br><span class="ph">[ANSCHRIFT: Straße Hausnummer, PLZ Ort, Deutschland]</span><br>E-Mail: <a href="mailto:hallo@viteska.de">hallo@viteska.de</a></p>
+</div>
+
+<h2>Daten auf deinem iPhone</h2>
+<div class="card">
+  <p>Viteska speichert alles, was du einträgst, in einer Datenbank in der App auf deinem iPhone: Mahlzeiten und Mengen, Angaben für die Referenzwerte (Alter, Geschlecht, auf Wunsch eigene Ziele und Fitness-Angaben), Vorrat und Einkaufsliste mit Preisen aus Kassenbons, eigene Rezepte und Rezeptfotos sowie Einstellungen.</p>
+  <p>Diese Daten werden nicht an uns oder Dritte übertragen. Ernährungsangaben können Rückschlüsse auf deine Gesundheit zulassen. Gerade deshalb verlassen sie dein Gerät nicht.</p>
+  <p>Wenn du das iPhone-Backup (iCloud oder Computer) eingeschaltet hast, sichert iOS die App-Daten wie bei jeder anderen App mit. Das regelt Apple, wir haben darauf keinen Zugriff. Löschst du die App, sind die Daten auf dem iPhone weg.</p>
+</div>
+
+<h2>Verbindungen ins Internet</h2>
+<div class="card">
+  <h3>1. App-Updates (Expo, EAS Update)</h3>
+  <p><strong>Wann:</strong> bei jedem Start der App.<br><strong>Wohin:</strong> Server von Expo (650 Industries, Inc., USA), Adresse u.expo.dev.<br><strong>Was:</strong> Die App fragt, ob es eine neue Version des App-Inhalts gibt, und lädt sie gegebenenfalls herunter. Dabei werden technisch deine IP-Adresse sowie Angaben zur App und zum Gerät übertragen (z. B. Betriebssystem, App-Version, Update-Kanal und Kennung des aktuell installierten Updates). Inhalte aus der App (Einträge, Rezepte usw.) werden nicht übertragen.</p>
+  <p><strong>Zweck und Rechtsgrundlage:</strong> Fehlerbehebungen und Verbesserungen ohne neuen App-Store-Download; berechtigtes Interesse an einer sicheren, funktionierenden App (Art. 6 Abs. 1 lit. f DSGVO). Datenschutzhinweise von Expo: <a href="https://expo.dev/privacy">expo.dev/privacy</a>. Expo kann Daten in den USA verarbeiten.</p>
+</div>
+<div class="card">
+  <h3>2. Barcode-Scan (Open Food Facts)</h3>
+  <p><strong>Wann:</strong> nur, wenn du einen Barcode scannst.<br><strong>Wohin:</strong> Open Food Facts (gemeinnütziger Verein, Frankreich), Adresse world.openfoodfacts.org.<br><strong>Was:</strong> die Nummer des Barcodes, technisch außerdem deine IP-Adresse. Die App nennt sich dabei mit ihrem Namen und einer Kontaktadresse des Entwicklers, wie Open Food Facts es verlangt. Angaben über dich werden nicht übertragen.</p>
+  <p><strong>Zweck und Rechtsgrundlage:</strong> Nährwerte des Produkts abrufen, das du ausdrücklich scannst (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Datenschutzhinweise: <a href="https://world.openfoodfacts.org/privacy">world.openfoodfacts.org/privacy</a>.</p>
+</div>
+<div class="card">
+  <h3>3. Rezepte teilen (GitHub Pages)</h3>
+  <p>Teilst du ein Rezept, erzeugt die App einen Link auf viteska.de (bereitgestellt über GitHub Pages; ältere Links auf tyork2000.github.io werden dorthin weitergeleitet). Das ganze Rezept steht im Link hinter dem Zeichen „#“. Dieser Teil wird vom Browser <strong>nicht an den Server übertragen</strong>, sondern nur auf dem Gerät gelesen. Erst wenn jemand den Link öffnet, ruft sein Gerät die Seite bei GitHub (GitHub, Inc., USA) ab; dabei verarbeitet GitHub technisch die IP-Adresse. Datenschutzhinweise von GitHub: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+  <p>Damit solche Links direkt in der App aufgehen, prüft iOS über Apple einmalig die Zuordnung der Adresse zur App. Das geschieht durch iOS, nicht durch Viteska.</p>
+</div>
+<div class="card">
+  <h3>4. Links, die du antippst</h3>
+  <p>Quellenangaben, Fotografen-Links sowie diese Seiten öffnen sich im Browser (Safari). Dann gelten die Datenschutzhinweise der jeweiligen Website.</p>
+</div>
+
+<h2>Funktionen ohne Internet</h2>
+<div class="card">
+  <ul>
+    <li><strong>Spracheingabe:</strong> Die Spracherkennung läuft <strong>nur auf deinem iPhone</strong> (Apple-Spracherkennung im Gerätemodus). Die App erzwingt das; kann dein iPhone die gewählte Sprache nicht auf dem Gerät erkennen, bleibt das Mikrofon aus und du tippst den Satz. Audio und Text werden nicht verschickt.</li>
+    <li><strong>Kassenbon und Texterkennung:</strong> Der Text auf dem Foto wird auf dem iPhone gelesen (Apple Vision). Das Foto des Bons wird nicht gespeichert und nicht verschickt.</li>
+    <li><strong>Rezeptfotos:</strong> Fotos, die du für ein eigenes Rezept aufnimmst, liegen nur in der App auf deinem iPhone. Beim Teilen wird kein Foto mitgeschickt; die Teilen-Karte als Bild verschickst du selbst über das Teilen-Menü von iOS.</li>
+  </ul>
+</div>
+
+<h2>Berechtigungen</h2>
+<div class="card">
+  <ul>
+    <li><strong>Kamera:</strong> Barcodes, Kassenbons und Rezeptfotos aufnehmen.</li>
+    <li><strong>Mikrofon und Spracherkennung:</strong> nur, wenn du sagst, was du gegessen hast.</li>
+    <li><strong>Fotos:</strong> Viteska greift nicht auf deine Fotomediathek zu und fragt auch nicht danach.</li>
+  </ul>
+  <p class="muted" style="margin-top:8px">Du kannst die Berechtigungen jederzeit in den iPhone-Einstellungen unter „Viteska“ ändern.</p>
+</div>
+
+<h2>Absturzberichte</h2>
+<div class="card">
+  <p>Viteska enthält keine eigenen Absturz- oder Analyse-Werkzeuge. Hast du in iOS erlaubt, Analysedaten mit App-Entwicklern zu teilen (Einstellungen → Datenschutz &amp; Sicherheit → Analyse &amp; Verbesserungen), stellt Apple uns anonymisierte Absturzberichte zur Verfügung. Diese enthalten technische Angaben (Gerätemodell, iOS-Version, Programmstelle des Fehlers), aber keine Inhalte aus der App.</p>
+</div>
+
+<h2>Deine Rechte</h2>
+<div class="card">
+  <p>Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Da wir selbst keine Daten über dich speichern, können wir dir in der Regel nur bestätigen, dass bei uns nichts vorliegt. Für die Verarbeitung bei Expo, Open Food Facts und GitHub wende dich bitte an diese Anbieter (Links oben). Fragen gern per E-Mail an <a href="mailto:hallo@viteska.de">hallo@viteska.de</a>.</p>
+</div>
+
+<h2>Änderungen</h2>
+<div class="card">
+  <p>Ändert sich, welche Verbindungen die App aufbaut, passen wir diese Erklärung an. Stand: Dezember 2026.</p>
+</div>
+
+<footer><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a><a href="/support/">Hilfe und Kontakt</a></footer>
+</main>
+</body>
+</html>
