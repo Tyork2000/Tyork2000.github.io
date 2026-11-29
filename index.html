@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Viteska – Nährstoffe statt Kalorien</title>
+<title>Viteska – Mehr als nur Kalorien</title>
 <meta name="description" content="Viteska zeigt dir, ob du genug Vitamine und Mineralstoffe bekommst. Kassenbon scannen, Vorrat, passende Rezepte. Kostenlos, ohne Konto, alles bleibt auf deinem iPhone.">
-<meta property="og:title" content="Viteska – Nährstoffe statt Kalorien">
+<meta property="og:title" content="Viteska – Mehr als nur Kalorien">
 <meta property="og:description" content="Sieh auf einen Blick, ob du heute genug Eisen, B12, Magnesium & Co. bekommst. Kostenlos, ohne Konto.">
 <meta name="theme-color" content="#0E1A13">
 <style>
@@ -46,7 +46,7 @@ h1 em{font-style:normal;color:var(--ac)}
 .br{display:grid;grid-template-columns:78px 1fr 34px;gap:8px;align-items:center;font-size:11.5px;padding:4px 0}
 .br div{height:6px;border-radius:9px;background:var(--ln);overflow:hidden}.br i{display:block;height:100%;border-radius:9px;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
 .br em{font-style:normal;color:var(--mu);text-align:right}
-.rc{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:16px;padding:10px;margin-top:10px}.rci{width:52px;height:52px;border-radius:12px;flex:none;background:linear-gradient(135deg,#e9b44c,#c77a2a)}.rcm{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);font-weight:700}.rcn{font-size:13.5px;font-weight:700}.rcs{font-size:11px;color:var(--ac)}
+.rc{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:16px;padding:10px;margin-top:10px}.rci{width:58px;height:58px;border-radius:12px;flex:none;background:linear-gradient(135deg,#e9b44c,#c77a2a) center/cover no-repeat}.rcm{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);font-weight:700}.rcn{font-size:13.5px;font-weight:700}.rcs{font-size:11px;color:var(--ac)}
 /* sections */
 section{padding:70px 0}
 h2{font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.03em;margin:0 0 12px;font-weight:800}
@@ -98,9 +98,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--tx)}
 
 <header class="hero">
   <div class="rv">
-    <h1 data-i="h1">Nährstoffe statt <em>Kalorien.</em></h1>
-    <p class="sub" data-i="sub">Sieh auf einen Blick, ob du heute genug Eisen, B12, Magnesium &amp; Co. bekommst. Einfach sagen, was du gegessen hast. Kostenlos, ohne Konto, alles bleibt auf deinem iPhone.</p>
-    <div class="cta"><a class="btn" id="store1" href="#"><span data-i="store">Im App Store laden</span></a><span class="note" data-i="free">Kostenlos · iPhone</span></div>
+    <h1 data-i="h1">Mehr als nur <em>Kalorien.</em></h1>
+    <p class="sub" data-i="sub">Sieh auf einen Blick, ob du heute genug Eisen, B12, Magnesium &amp; Co. bekommst. Einfach sagen, was du gegessen hast.</p>
+    <div class="cta"><a class="btn" id="store1" href="#"><span data-i="store">Im App Store laden</span></a></div>
     <div class="pills"><span data-i="p1">Kein Konto</span><span data-i="p2">Keine Werbung</span><span data-i="p3">Funktioniert offline</span></div>
   </div>
   <div class="rv">
@@ -111,25 +111,25 @@ footer a{text-decoration:none}footer a:hover{color:var(--tx)}
       <div class="ring"><svg id="ring" width="170" height="170" viewBox="0 0 100 100"></svg></div>
       <div class="pct"><b>72 %</b> <span data-i="covered">gedeckt</span></div>
       <div class="bars" id="bars"></div>
-      <div class="rc"><div class="rci"></div><div><div class="rcm" data-i="rcm">Vorschlag · Abend</div><div class="rcn" data-i="rcn">Linsen-Dal mit Spinat</div><div class="rcs" data-i="rcs">+ Eisen · + Folat · 30 Min</div></div></div>
+      <div class="rc"><div class="rci" id="rci"></div><div><div class="rcm" id="rcm"></div><div class="rcn" id="rcn"></div><div class="rcs" id="rcs"></div></div></div>
     </div>
   </div>
 </header>
 </div>
 
 <section><div class="w">
-  <h2 class="rv" data-i="fh">Was Viteska für dich macht</h2>
+  <h2 class="rv" data-i="fh">Was Viteska für dich macht.</h2>
   <p class="h2s rv" data-i="fs">18 Vitamine und Mineralstoffe, dazu Salz und Zucker als Obergrenze. Ohne Kalorienzählen, ohne Wiegen.</p>
   <div class="feat">
     <div class="f rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
       <h3 data-i="f1h">Sagen statt suchen</h3><p data-i="f1p">Sprich oder tippe einfach, was du gegessen hast. Viteska erkennt Lebensmittel und Mengen.</p>
       <div class="ex" data-i="f1e">„Zwei Eier und eine Scheibe Vollkornbrot zum Frühstück“ → <b>erkannt</b></div></div>
     <div class="f rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h12v19l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5z"/><path d="M9 7.5h6M9 11h6M9 14.5h4"/></svg></div>
-      <h3 data-i="f2h">Kassenbon rein, Vorrat voll</h3><p data-i="f2p">Bon abfotografieren, und dein Einkauf landet im Vorrat, sortiert nach Kühlschrank, Tiefkühler und Schrank. Mit Hinweis, was bald weg muss.</p></div>
+      <h3 data-i="f2h">Kassenbon scannen</h3><p data-i="f2p">Fotografier deinen Bon. Viteska erkennt die einzelnen Lebensmittel und sortiert sie in deinen Vorrat: Kühlschrank, Tiefkühler, Schrank. Und du siehst, was bald weg muss.</p></div>
     <div class="f rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M9 7c0-1.5 1-2 1-3.5M13 7c0-1.5 1-2 1-3.5"/></svg></div>
-      <h3 data-i="f3h">Rezepte, die zu dir passen</h3><p data-i="f3p">Vorschläge, die füllen, was dir heute noch fehlt, und am besten das verbrauchen, was du schon zu Hause hast.</p></div>
-    <div class="f rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"/></svg></div>
-      <h3 data-i="f4h">Eigene Rezepte teilen</h3><p data-i="f4p">Omas Tomatensoße oder das Rezept aus dem Video: Foto, Zutaten, fertig. Per Link an Freunde, die es mit einem Tipp übernehmen.</p></div>
+      <h3 data-i="f3h">Rezepte, die zu dir passen</h3><p data-i="f3p">Viteska schlägt dir Rezepte vor, die genau das liefern, was dir heute noch fehlt. Lieblingsgerichte und Neues.</p></div>
+    <div class="f rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></div>
+      <h3 data-i="f4h">Eigene Rezepte teilen</h3><p data-i="f4p">Omas Tomatensoße, aber kein Rezept dafür? Oder einfach frei Schnauze gekocht? Foto machen, Zutaten eintragen, fertig. Und mit Freunden teilen, damit sie es nachkochen.</p></div>
   </div>
 </div></section>
 
@@ -137,29 +137,29 @@ footer a{text-decoration:none}footer a:hover{color:var(--tx)}
   <div class="priv rv">
     <div>
       <h2 data-i="ph">Deine Daten bleiben bei dir.</h2>
-      <p class="h2s" style="margin:0" data-i="ps">Kein Konto, kein Server mit deinen Daten, keine Werbung, kein Tracking. Was du isst, geht niemanden etwas an.</p>
+      <p class="h2s" style="margin:0" data-i="ps">Kein Konto, keine Werbung, kein Tracking. Deine Einträge bleiben auf deinem iPhone.</p>
     </div>
     <div class="pl">
-      <div class="pi"><b data-i="q1">Kein Konto</b><span data-i="q1s">Öffnen und loslegen</span></div>
-      <div class="pi"><b data-i="q2">Offline</b><span data-i="q2s">Alles läuft auf dem iPhone</span></div>
-      <div class="pi"><b data-i="q3">Keine Werbung</b><span data-i="q3s">Auch kein Tracking</span></div>
-      <div class="pi"><b data-i="q4">Fundierte Daten</b><span data-i="q4s">BLS und DGE-Referenzwerte</span></div>
+      <div class="pi"><b data-i="q1">Kein Konto</b><span data-i="q1s">Einfach öffnen und loslegen.</span></div>
+      <div class="pi"><b data-i="q2">Offline</b><span data-i="q2s">Deine Einträge bleiben auf dem iPhone und gehen an keinen Server.</span></div>
+      <div class="pi"><b data-i="q3">Keine Werbung</b><span data-i="q3s">Bewusst so entschieden. Auch kein Tracking.</span></div>
+      <div class="pi"><b data-i="q4">Fundierte Daten</b><span data-i="q4s">Nährwerte aus dem BLS, Tagesziele nach DGE.</span></div>
     </div>
   </div>
 </div></section>
 
 <section><div class="w">
-  <h2 class="rv" data-i="sh">So einfach geht’s</h2>
+  <h2 class="rv" data-i="sh">So einfach geht’s.</h2>
   <p class="h2s rv" data-i="ss">In unter einer Minute weißt du, wo du heute stehst.</p>
   <div class="steps">
     <div class="st rv"><h3 data-i="s1">Eintragen</h3><p data-i="s1p">Sagen, tippen, Barcode oder Kassenbon.</p></div>
-    <div class="st rv"><h3 data-i="s2">Sehen</h3><p data-i="s2p">Die Steine füllen sich. Grün heißt: gedeckt.</p></div>
-    <div class="st rv"><h3 data-i="s3">Ausgleichen</h3><p data-i="s3p">Ein Rezept, das genau die Lücken schließt.</p></div>
+    <div class="st rv"><h3 data-i="s2">Sehen</h3><p data-i="s2p">Die Steine füllen sich. Grün heißt gedeckt, Gelb heißt da fehlt noch was, Rot heißt zu viel Salz oder Zucker.</p></div>
+    <div class="st rv"><h3 data-i="s3">Ausgleichen</h3><p data-i="s3p">Ein Rezept, das genau deine Lücken schließt.</p></div>
   </div>
 </div></section>
 
 <section><div class="w">
-  <h2 class="rv" data-i="qh">Häufige Fragen</h2>
+  <h2 class="rv" data-i="qh">Häufige Fragen.</h2>
   <div class="rv" style="margin-top:26px">
     <details><summary data-i="a1">Zählt Viteska Kalorien?</summary><p data-i="a1p">Nein. Es geht um Vitamine, Mineralstoffe, Ballaststoffe und Eiweiß. Wer trainiert, kann in den Einstellungen einen Fitness-Modus mit Makros einschalten.</p></details>
     <details><summary data-i="a2">Was kostet die App?</summary><p data-i="a2p">Nichts. Viteska ist kostenlos, ohne Werbung und ohne Konto.</p></details>
@@ -172,35 +172,42 @@ footer a{text-decoration:none}footer a:hover{color:var(--tx)}
 <div class="w final">
   <svg class="logo" width="64" height="64" viewBox="0 0 100 100"></svg>
   <h2 class="rv" data-i="eh">Schon gewusst, was dir heute fehlt?</h2>
-  <p class="h2s rv" style="margin:0 auto" data-i="es">Lade Viteska und finde es in einer Minute heraus.</p>
+  <p class="h2s rv" style="margin:0 auto" data-i="es">Lade Viteska und finde es heraus.</p>
   <div class="cta"><a class="btn" id="store2" href="#"><span data-i="store">Im App Store laden</span></a></div>
 </div>
 
 <footer><div class="w">
   <div>© 2026 Viteska · <a href="mailto:info@viteska.de">info@viteska.de</a>
-    <div class="src" data-i="src">Nährwertdaten: Bundeslebensmittelschlüssel (BLS) 4.0, Max Rubner-Institut, CC BY 4.0, für die App aufbereitet. Produktdaten: Open Food Facts, ODbL.</div></div>
+    <div class="src" data-i="src">Nährwertdaten: Bundeslebensmittelschlüssel (BLS) 4.0, Max Rubner-Institut, CC BY 4.0, für die App aufbereitet. Produktdaten: Open Food Facts, ODbL. Foto: Jenn Kosar / Unsplash.</div></div>
   <nav><a href="/impressum" data-i="imp">Impressum</a><a href="/datenschutz" data-i="dat">Datenschutz</a><a href="/support" data-i="sup">Hilfe &amp; Kontakt</a></nav>
 </div></footer>
 
 <script>
 // ===== Nach der Freigabe durch Apple hier den App-Store-Link eintragen =====
 const APP_STORE_URL = "";   // z. B. "https://apps.apple.com/de/app/viteska/id1234567890"
+
+// Rezept im Handy-Bild: Foto aus content/rezepte/<ordner>/bild.jpg nach img/rezept.jpg kopieren
+const REZEPT = {
+  bild: "img/rezept.jpg",
+  de: { meal: "Vorschlag · Frühstück", name: "Shakshuka", info: "+ Eiweiß · + Vitamin C · 25 Min" },
+  en: { meal: "Suggestion · Breakfast", name: "Shakshuka", info: "+ Protein · + Vitamin C · 25 min" }
+};
 // ==========================================================================
 
 const T={
 de:{store:"Im App Store laden",soon:"Bald im App Store"},
-en:{h1:'Nutrients, not <em>calories.</em>',sub:"See at a glance whether you’re getting enough iron, B12, magnesium and more today. Just say what you ate. Free, no account, everything stays on your iPhone.",store:"Download on the App Store",soon:"Coming soon to the App Store",free:"Free · iPhone",p1:"No account",p2:"No ads",p3:"Works offline",today:"Today",date:"Your day so far",rcm:"Suggestion · Dinner",rcn:"Lentil dal with spinach",rcs:"+ Iron · + Folate · 30 min",covered:"covered",
-fh:"What Viteska does for you",fs:"18 vitamins and minerals, plus salt and sugar as upper limits. No calorie counting, no weighing.",
+en:{h1:'More than just <em>calories.</em>',sub:"See at a glance whether you’re getting enough iron, B12, magnesium and more today. Just say what you ate.",store:"Download on the App Store",soon:"Coming soon to the App Store",p1:"No account",p2:"No ads",p3:"Works offline",today:"Today",date:"Your day so far",covered:"covered",
+fh:"What Viteska does for you.",fs:"18 vitamins and minerals, plus salt and sugar as upper limits. No calorie counting, no weighing.",
 f1h:"Say it, don’t search it",f1p:"Just speak or type what you ate. Viteska recognises foods and amounts.",f1e:"“Two eggs and a slice of wholegrain bread for breakfast” → <b>recognised</b>",
-f2h:"Scan the receipt, fill the pantry",f2p:"Snap your grocery receipt and your shopping lands in your pantry, sorted by fridge, freezer and cupboard, with a hint for what to use up soon.",
-f3h:"Recipes that fit you",f3p:"Suggestions that fill what you’re still missing today, ideally using what you already have at home.",
-f4h:"Share your own recipes",f4p:"Grandma’s tomato sauce or that recipe from a video: photo, ingredients, done. Send a link and friends add it with one tap.",
-ph:"Your data stays with you.",ps:"No account, no server with your data, no ads, no tracking. What you eat is nobody else’s business.",
-q1:"No account",q1s:"Open it and go",q2:"Offline",q2s:"Everything runs on your iPhone",q3:"No ads",q3s:"And no tracking",q4:"Solid data",q4s:"German food database (BLS) and DGE reference values",
-sh:"How it works",ss:"In under a minute you know where you stand today.",s1:"Log",s1p:"Speak, type, scan a barcode or a receipt.",s2:"See",s2p:"The stones fill up. Green means covered.",s3:"Balance",s3p:"A recipe that closes exactly your gaps.",
-qh:"FAQ",a1:"Does Viteska count calories?",a1p:"No. It’s about vitamins, minerals, fibre and protein. If you train, you can switch on a fitness mode with macros in settings.",a2:"What does it cost?",a2p:"Nothing. Viteska is free, without ads and without an account.",a3:"Where does the nutrition data come from?",a3p:"From the German Food Code (BLS) by the Max Rubner Institute. Daily targets follow the DGE/ÖGE reference values. Barcode products come from Open Food Facts.",a4:"Is there an Android version?",a4p:"Not yet. If enough people ask for it, it will come. Feel free to write to us.",a5:"Does Viteska replace nutrition advice?",a5p:"No. Viteska shows an estimate based on general reference values. For health questions, please talk to a doctor or a nutrition professional.",
-eh:"Do you know what you’re missing today?",es:"Get Viteska and find out in a minute.",
-src:"Nutrition data: German Food Code (BLS) 4.0, Max Rubner Institute, CC BY 4.0, adapted for the app. Product data: Open Food Facts, ODbL.",imp:"Imprint",dat:"Privacy",sup:"Help & contact"}};
+f2h:"Scan your receipt",f2p:"Snap your receipt. Viteska recognises each item and sorts it into your pantry: fridge, freezer, cupboard. And you see what to use up soon.",
+f3h:"Recipes that fit you",f3p:"Viteska suggests recipes that deliver exactly what you’re still missing today. Old favourites and new ideas.",
+f4h:"Share your own recipes",f4p:"Grandma’s tomato sauce but no recipe for it? Or just cooked something freestyle? Take a photo, add the ingredients, done. Share it with friends so they can cook it too.",
+ph:"Your data stays with you.",ps:"No account, no ads, no tracking. Your entries stay on your iPhone.",
+q1:"No account",q1s:"Just open it and go.",q2:"Offline",q2s:"Your entries stay on your iPhone and never go to a server.",q3:"No ads",q3s:"A deliberate choice. No tracking either.",q4:"Solid data",q4s:"Nutrient data from the German Food Code (BLS), daily targets from DGE.",
+sh:"How it works.",ss:"In under a minute you know where you stand today.",s1:"Log",s1p:"Speak, type, scan a barcode or a receipt.",s2:"See",s2p:"The stones fill up. Green means covered, yellow means something’s still missing, red means too much salt or sugar.",s3:"Balance",s3p:"A recipe that closes exactly your gaps.",
+qh:"FAQ.",a1:"Does Viteska count calories?",a1p:"No. It’s about vitamins, minerals, fibre and protein. If you train, you can switch on a fitness mode with macros in settings.",a2:"What does it cost?",a2p:"Nothing. Viteska is free, without ads and without an account.",a3:"Where does the nutrition data come from?",a3p:"From the German Food Code (BLS) by the Max Rubner Institute. Daily targets follow the DGE/ÖGE reference values. Barcode products come from Open Food Facts.",a4:"Is there an Android version?",a4p:"Not yet. If enough people ask for it, it will come. Feel free to write to us.",a5:"Does Viteska replace nutrition advice?",a5p:"No. Viteska shows an estimate based on general reference values. For health questions, please talk to a doctor or a nutrition professional.",
+eh:"Do you know what you’re missing today?",es:"Get Viteska and find out.",
+src:"Nutrition data: German Food Code (BLS) 4.0, Max Rubner Institute, CC BY 4.0, adapted for the app. Product data: Open Food Facts, ODbL. Photo: Jenn Kosar / Unsplash.",imp:"Imprint",dat:"Privacy",sup:"Help & contact"}};
 const DE={};document.querySelectorAll("[data-i]").forEach(e=>DE[e.dataset.i]=e.innerHTML);
 let lang=(navigator.language||"de").toLowerCase().startsWith("de")?"de":"en";
 try{const s=localStorage.getItem("vk-lang");if(s)lang=s}catch(e){}
@@ -212,6 +219,7 @@ function apply(){
     if(APP_STORE_URL){a.href=APP_STORE_URL;a.classList.remove("soon");s.textContent=T[lang].store}
     else{a.removeAttribute("href");a.classList.add("soon");s.textContent=T[lang].soon}});
   bars();
+  const r=REZEPT[lang];document.getElementById("rcm").textContent=r.meal;document.getElementById("rcn").textContent=r.name;document.getElementById("rcs").textContent=r.info;
 }
 document.getElementById("lang").onclick=()=>{lang=lang==="de"?"en":"de";try{localStorage.setItem("vk-lang",lang)}catch(e){}apply()};
 
@@ -221,15 +229,16 @@ function stones(colors){let h="";for(let k=0;k<20;k++){const a=k*18,r=a*Math.PI/
   h+=`<rect x="-3.7" y="-6.6" width="7.4" height="13.2" rx="2.2" fill="${colors[k]}" transform="translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${a})" style="transition:fill .35s ${k*45}ms"/>`}
   return h+'<circle cx="50" cy="50" r="10" fill="#FBF7EE"/><circle cx="50" cy="50" r="3.4" fill="#D9A521"/>'}
 const brand=[...Array(20)].map((_,k)=>O.includes(k)?"#D9A521":J[k%5]);
+(function(){const im=new Image();im.onload=()=>{document.getElementById("rci").style.backgroundImage="url('"+REZEPT.bild+"')"};im.src=REZEPT.bild})();
 document.querySelectorAll(".logo").forEach(s=>s.innerHTML=stones(brand));
 // Ring färbt sich wie in der App in den Tagesstand
-const ST=["f","f","l","f","f","e","f","l","f","f","f","e","f","f","l","f","f","f","f","f"],SC={f:"#7BD87F",l:"#FFCF33",e:"#2A4A37"};
+const ST=["f","f","l","f","f","e","f","l","f","f","f","e","f","f","l","f","f","f","o","f"],SC={f:"#7BD87F",l:"#FFCF33",e:"#2A4A37",o:"#FF6369"};
 const ring=document.getElementById("ring");ring.innerHTML=stones(brand);
 setTimeout(()=>ring.querySelectorAll("rect").forEach((r,k)=>r.setAttribute("fill",SC[ST[k]])),900);
 
 function bars(){
-  const N=lang==="de"?[["Eisen",64],["Vitamin B12",100],["Magnesium",71],["Folat",48],["Calcium",82]]:[["Iron",64],["Vitamin B12",100],["Magnesium",71],["Folate",48],["Calcium",82]];
-  const b=document.getElementById("bars");b.innerHTML=N.map(([n,v])=>`<div class="br"><span>${n}</span><div><i data-w="${v}" style="background:${v>=80?"#7BD87F":"#FFCF33"}"></i></div><em>${v} %</em></div>`).join("");
+  const N=lang==="de"?[["Eisen",64],["Vitamin B12",100],["Magnesium",71],["Folat",48],["Salz",112,1]]:[["Iron",64],["Vitamin B12",100],["Magnesium",71],["Folate",48],["Salt",112,1]];
+  const b=document.getElementById("bars");b.innerHTML=N.map(([n,v,lim])=>`<div class="br"><span>${n}</span><div><i data-w="${Math.min(v,100)}" style="background:${lim?(v>100?"#FF6369":"#7BD87F"):(v>=80?"#7BD87F":"#FFCF33")}"></i></div><em${lim&&v>100?' style="color:#FF6369"':""}>${v} %</em></div>`).join("");
   setTimeout(()=>b.querySelectorAll("i").forEach(i=>i.style.width=i.dataset.w+"%"),300);
 }
 // Einblenden beim Scrollen
