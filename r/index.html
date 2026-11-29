@@ -34,6 +34,10 @@
   <p class="hint" id="noapp">Noch keine App? Viteska gibt es bald im App Store (zurzeit als TestFlight-Version).</p>
 </div>
 <script>
+// ▼ Nach der Freigabe durch Apple hier den App-Store-Link eintragen, z. B. "https://apps.apple.com/app/id1234567890".
+//   Leer = Hinweis auf die TestFlight-Version.
+const APP_STORE_URL = '';
+
 // Geteiltes Viteska-Rezept (Auftrag 9, E2): Das Rezept steckt komplett im Teil hinter „#“ (JSON, deflate-raw,
 // base64url). Der Server sieht ihn nie. Entpacken mit DecompressionStream des Browsers – keine fremden Skripte.
 const MEALS = { fr: 'Frühstück', mi: 'Mittag', ab: 'Abend', sn: 'Snack' };
@@ -72,6 +76,7 @@ function fail(text) {
     ${r.q ? `<p class="src">Quelle: ${esc(r.q)}</p>` : ''}`;
   // Ist die App installiert, öffnet iOS den Link schon direkt in der App (Universal Link); sonst dieser Knopf
   document.getElementById('open').href = `viteska://r#${frag}`;
+  if (APP_STORE_URL) document.getElementById('noapp').innerHTML = `Noch keine App? <a href="${APP_STORE_URL}">Viteska im App Store laden</a>`;
   document.getElementById('bar').hidden = false;
 })();
 </script>
